@@ -163,6 +163,7 @@ def plot(rows: list[dict], path: Path, tag: str) -> None:
     axes[0].legend(handles, colors.keys(), loc="lower right", fontsize=8, frameon=False)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
+    fig.savefig(path.with_suffix(".svg"))  # 矢量版，便于在 GitHub 上直接预览
     plt.close(fig)
 
 

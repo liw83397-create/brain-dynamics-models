@@ -40,7 +40,7 @@ brain-dynamics-models/
 │   ├── build_report.py   从零生成上述 Word 报告
 │   └── docx_preview.py   把 docx 按真实排版参数渲染成 HTML，用于校对
 ├── run_all.py           一键训练 + 比较 + 出图
-└── results/             comparison_*.csv / .json / .png
+└── results/             comparison_*.csv / .json / .png / .svg
 ```
 
 ---
@@ -57,7 +57,7 @@ uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python run_all.py --both --with-hrf      # 两种数据，并加一层 BOLD 观测
 ```
 
-输出：控制台对比表 + `results/comparison_<tag>.csv` + `.json` + `.png`。
+输出：控制台对比表 + `results/comparison_<tag>.csv` + `.json` + `.png`（150dpi）+ `.svg`（矢量）。
 
 部分模型可单独跑：
 
