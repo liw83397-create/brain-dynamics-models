@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If this software is useful in your work, please cite the original paper below."
+title: "brain-dynamics-models: 脑动力学 11 个线性/非线性模型的独立 Python 实现"
+type: software
+license: MIT
+version: 0.1.0
+date-released: "2026-12-16"
+repository-code: "https://github.com/liw83397-create/brain-dynamics-models"
+keywords:
+  - computational neuroscience
+  - system identification
+  - resting-state dynamics
+  - effective connectivity
+  - linear models
+  - neural mass model
+references:
+  - type: article
+    title: "Macroscopic resting-state brain dynamics are best described by linear models"
+    authors:
+      - family-names: Nozari
+        given-names: Erfan
+      - family-names: Bertolero
+        given-names: Maxwell A.
+      - family-names: Stiso
+        given-names: Jennifer
+      - family-names: Caciagli
+        given-names: Lorenzo
+      - family-names: Cornblath
+        given-names: Eli J.
+      - family-names: He
+        given-names: Xiaosong
+      - family-names: Mahadevan
+        given-names: Arun S.
+      - family-names: Pappas
+        given-names: George J.
+      - family-names: Bassett
+        given-names: Dani S.
+    journal: "Nature Biomedical Engineering"
+    volume: 8
+    start: 68
+    end: 84
+    year: 2024
+    doi: "10.1038/s41551-023-01117-y"

@@ -1,5 +1,9 @@
 # 脑动力学十一种线性 / 非线性模型：可运行实现
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Models](https://img.shields.io/badge/models-11%20families%20%2F%2017%20impls-orange)
+
 把 Nozari et al. (arXiv:2012.12351 / *Nature Biomedical Engineering*) 论文 Methods 里的
 11 个模型族，用 Python 各实现一遍，并放在同一套评价体系下比较。
 
@@ -125,5 +129,6 @@ LSTM 用截断 BPTT 等），逐条列在 `docs/11_models.md` 第 14 节。绝�
 * 本仓库是对上述论文 Methods 部分的**独立 Python 实现**，用于学习与教学，**不包含**论文官方代码。
 * 论文官方 MATLAB 实现为 CC BY-NC 4.0（仅限非商业用途）。本仓库代码为另写，但思路与公式来源于该论文；
   若用于商业场景，请自行确认许可边界。
-* 本仓库目前未附 `LICENSE` 文件，开源前建议按需要补充（例如 MIT / Apache-2.0，或注明仅限学术使用）。
+* 本仓库**代码**采用 MIT 许可证，见 [`LICENSE`](LICENSE)；论文文本与官方 MATLAB 代码的许可不受本仓库影响。
+* 引用信息见 [`CITATION.cff`](CITATION.cff)。
 * 若在汇报或文章中引用，建议同时引用原论文：Nozari A. et al., *Nat. Biomed. Eng.* (2024), arXiv:2012.12351。
