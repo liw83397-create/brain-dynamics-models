@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.14
+scikit-learn>=1.5
+matplotlib>=3.9
+# 第 5、6、7、8 族（NMM / MLP / CNN / LSTM）需要；其余模型不依赖
+torch>=2.4
